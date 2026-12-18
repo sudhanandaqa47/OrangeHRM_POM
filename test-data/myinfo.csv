@@ -1,0 +1,5 @@
+testId,otherId,maritalStatus,gender,licenseExpiryDate,street1,city,zip,mobile,name,relationship
+TC09,OID{{id}},Single,Male,today+365,,,,,,
+TC10,,,,,221B Baker Street,Chennai,600001,9000011111,,
+TC22,,,,,,,,9888877777,Contact {{unique}},Brother
+TC23,,,,,,,,,Kid {{unique}},Child

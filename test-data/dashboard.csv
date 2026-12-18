@@ -1,0 +1,3 @@
+testId,widgets,quickLaunch,quickLaunchUrls,quickLaunchHeadings,visibleMenus,hiddenMenus
+TC21,Time at Work|My Actions|Quick Launch|Buzz Latest Posts|Employees on Leave Today,Assign Leave|Leave List|Timesheets,leave/assignLeave|leave/viewLeaveList|time/viewEmployeeTimesheet,Assign Leave|Leave List|Select Employee,,
+TC08,,,,,My Info|Leave|Directory,Admin|PIM|Recruitment

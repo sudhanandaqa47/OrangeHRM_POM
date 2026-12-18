@@ -1,0 +1,6 @@
+testId,role,status,name,description,note,city,country,zip,newDescription,newName
+TC02,Admin,Enabled,,,,,,,,
+TC03,,,QA Job {{unique}},Created by Playwright,Automation note,,,,,
+TC04,,,Loc {{unique}},,,Hyderabad,India,500001,,
+TC05,,,Skill {{unique}},First description,,,,,Updated description,
+TC17,,,Status {{unique}},,,,,,,Status {{unique}} Edited

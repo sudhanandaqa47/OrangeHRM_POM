@@ -1,0 +1,2 @@
+testId,jobTitle,kpi,minRating,maxRating
+TC19,KPI Job {{unique}},Deliver quality {{unique}},1,5

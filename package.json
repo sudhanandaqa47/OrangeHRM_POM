@@ -1,0 +1,28 @@
+{
+  "name": "orangehrm_pom",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "test:allure": "rm -rf allure-results && playwright test --project=orangehrm; npm run allure:generate",
+    "allure:generate": "allure generate --clean",
+    "allure:open": "allure open allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "allure": "^3.34.1",
+    "allure-playwright": "^3.16.0",
+    "csv-parse": "^7.0.3",
+    "mysql2": "^3.27.0",
+    "typescript": "^7.0.2"
+  }
+}

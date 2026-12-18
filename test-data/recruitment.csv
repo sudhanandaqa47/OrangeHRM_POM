@@ -1,0 +1,3 @@
+testId,firstName,lastName,email,contactNumber,keyword,vacancyName,positions,managerId,managerFirstName,managerLastName
+TC06,Cand{{unique}},Date{{unique}},cand{{unique}}@test.com,9876543210,kw{{id}},,,,,
+TC20,,,,,,Vacancy {{unique}},2,{{id}},Mgr{{unique}},Hire{{unique}}
